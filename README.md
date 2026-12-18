@@ -1,5 +1,17 @@
 # JOSM 건물 평행화
 
+## 설치
+
+1. JOSM의 **환경설정 → 플러그인 → 사이트 구성**에서 아래 URL을 추가합니다.
+
+   ```text
+   https://github.com/osm-korea/josm-building-alignment/releases/latest/download/josm-plugins.txt
+   ```
+
+2. **목록 다운로드**를 누르고 `buildingalignment`를 선택한 뒤 JOSM을 다시 시작합니다.
+
+## 사용 방법
+
 편집 레이어에서 건물 두 개 이상을 선택하고 **도구 → Align Selected Buildings**를 실행합니다. 기본 단축키는 `Ctrl+Alt+Shift+A`이며 JOSM 환경설정에서 바꿀 수 있습니다.
 
 가장 긴 벽을 가진 건물을 기준으로 삼아 나머지 건물의 주된 벽 방향을 맞춥니다. 각 건물은 자체 중심을 기준으로 회전하므로 현재 지도 투영에서 변 길이와 각도가 보존됩니다. 다른 객체와 노드를 공유하는 건물, 멀티폴리곤의 구성원, 주된 벽 방향이 뚜렷하지 않은 윤곽은 건너뜁니다. `Ctrl+Z`로 한 번에 실행 취소할 수 있습니다.
