@@ -1,4 +1,4 @@
 Plugin-Class: org.openstreetmap.josm.plugins.buildingalignment.BuildingAlignmentPlugin
 Plugin-Description: Align selected buildings and fill the missing corner of L-shaped buildings.
 Plugin-Mainversion: 19678
-Plugin-Version: 0.1.1
+Plugin-Version: 0.1.2
